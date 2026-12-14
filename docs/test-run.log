@@ -1,0 +1,74 @@
+test_analytics (tests.test_api.APITests.test_analytics) ... ok
+test_auth (tests.test_api.APITests.test_auth) ... ok
+test_bad_json (tests.test_api.APITests.test_bad_json) ... ok
+test_datatype (tests.test_api.APITests.test_datatype) ... ok
+test_db_failure (tests.test_api.APITests.test_db_failure) ... ERROR:root:Storage health check failed.
+ok
+test_health (tests.test_api.APITests.test_health) ... ok
+test_history (tests.test_api.APITests.test_history) ... ok
+test_huge (tests.test_api.APITests.test_huge) ... ok
+test_internal_failure (tests.test_api.APITests.test_internal_failure) ... ERROR:root:Request failed: GET other
+ok
+test_invalid (tests.test_api.APITests.test_invalid) ... ok
+test_lambda_access_token (tests.test_api.APITests.test_lambda_access_token) ... ok
+test_lambda_id_token_rejected (tests.test_api.APITests.test_lambda_id_token_rejected) ... ok
+test_lambda_no_auth (tests.test_api.APITests.test_lambda_no_auth) ... ok
+test_missing (tests.test_api.APITests.test_missing) ... ok
+test_missing_route (tests.test_api.APITests.test_missing_route) ... ok
+test_notify_type (tests.test_api.APITests.test_notify_type) ... ok
+test_unknown (tests.test_api.APITests.test_unknown) ... ok
+test_valid (tests.test_api.APITests.test_valid) ... ok
+test_dynamo_mock (tests.test_database.DatabaseTests.test_dynamo_mock) ... ok
+test_expired (tests.test_database.DatabaseTests.test_expired) ... ok
+test_init (tests.test_database.DatabaseTests.test_init) ... ok
+test_insert (tests.test_database.DatabaseTests.test_insert) ... ok
+test_limit (tests.test_database.DatabaseTests.test_limit) ... ok
+test_metadata_only (tests.test_database.DatabaseTests.test_metadata_only) ... ok
+test_owner_isolation (tests.test_database.DatabaseTests.test_owner_isolation) ... ok
+test_parameterized (tests.test_database.DatabaseTests.test_parameterized) ... ok
+test_persistence (tests.test_database.DatabaseTests.test_persistence) ... ok
+setUpClass (tests.test_e2e.BrowserTests) ... skipped 'Chromium browser unavailable: BrowserType.launch: Target page, context or browser has been closed'
+test_benign (tests.test_engine.EngineTests.test_benign) ... ok
+test_boundaries (tests.test_engine.EngineTests.test_boundaries) ... ok
+test_cap (tests.test_engine.EngineTests.test_cap) ... ok
+test_credential (tests.test_engine.EngineTests.test_credential) ... ok
+test_distinct (tests.test_engine.EngineTests.test_distinct) ... ok
+test_empty (tests.test_engine.EngineTests.test_empty) ... ok
+test_encoded (tests.test_engine.EngineTests.test_encoded) ... ok
+test_http (tests.test_engine.EngineTests.test_http) ... ok
+test_invalid_type (tests.test_engine.EngineTests.test_invalid_type) ... ok
+test_ip (tests.test_engine.EngineTests.test_ip) ... ok
+test_long_url (tests.test_engine.EngineTests.test_long_url) ... ok
+test_malformed (tests.test_engine.EngineTests.test_malformed) ... ok
+test_no_link_fetch (tests.test_engine.EngineTests.test_no_link_fetch) ... ok
+test_normal_url (tests.test_engine.EngineTests.test_normal_url) ... ok
+test_oversized (tests.test_engine.EngineTests.test_oversized) ... ok
+test_phishing_email (tests.test_engine.EngineTests.test_phishing_email) ... ok
+test_scam_sms (tests.test_engine.EngineTests.test_scam_sms) ... ok
+test_shortened (tests.test_engine.EngineTests.test_shortened) ... ok
+test_subdomains (tests.test_engine.EngineTests.test_subdomains) ... ok
+test_suspicious_url (tests.test_engine.EngineTests.test_suspicious_url) ... ok
+test_local_assets (tests.test_frontend_static.FrontendStaticTests.test_local_assets) ... ok
+test_navigation (tests.test_frontend_static.FrontendStaticTests.test_navigation) ... ok
+test_safe_rendering (tests.test_frontend_static.FrontendStaticTests.test_safe_rendering) ... ok
+test_unique_ids_and_js_references (tests.test_frontend_static.FrontendStaticTests.test_unique_ids_and_js_references) ... ok
+test_full_workflow (tests.test_integration.IntegrationTests.test_full_workflow) ... ok
+test_health (tests.test_integration.IntegrationTests.test_health) ... ok
+test_host_rejected (tests.test_integration.IntegrationTests.test_host_rejected) ... ok
+test_html (tests.test_integration.IntegrationTests.test_html) ... ok
+test_no_path_traversal (tests.test_integration.IntegrationTests.test_no_path_traversal) ... ok
+test_origin_rejected (tests.test_integration.IntegrationTests.test_origin_rejected) ... ok
+test_wrong_content_type (tests.test_integration.IntegrationTests.test_wrong_content_type) ... ok
+test_disabled (tests.test_notifications.NotificationTests.test_disabled) ... ok
+test_failure (tests.test_notifications.NotificationTests.test_failure) ... WARNING:root:SNS notification failed.
+ok
+test_low_risk (tests.test_notifications.NotificationTests.test_low_risk) ... ok
+test_opt_in (tests.test_notifications.NotificationTests.test_opt_in) ... ok
+test_publish (tests.test_notifications.NotificationTests.test_publish) ... ok
+test_simulation (tests.test_notifications.NotificationTests.test_simulation) ... ok
+test_topic_missing (tests.test_notifications.NotificationTests.test_topic_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 65 tests in 4.083s
+
+OK (skipped=1)

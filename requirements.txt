@@ -1,0 +1,2 @@
+# Local runtime and tests use only Python's standard library.
+# boto3 is supplied by the AWS Lambda Python runtime.
