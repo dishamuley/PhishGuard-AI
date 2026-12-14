@@ -24,31 +24,33 @@ No pip dependencies, Docker, credentials, Node.js, or paid services are needed l
 - AWS SAM infrastructure for Lambda, HTTP API, Cognito JWT, DynamoDB, optional SNS, CloudWatch, private S3 and CloudFront OAC.
 
 
+
 ## Application Screenshots
 
 ### 1. Cybersecurity Dashboard
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](./screenshots/Dashboard.png)
 
 ### 2. URL Risk Scanner
 
-![URL Scanner](screenshots/url-scanner.png)
+![URL Scanner](./screenshots/URL-Scanner.png)
 
 ### 3. Phishing Email Scanner
 
-![Email Scanner](screenshots/email-scanner.png)
+![Email Scanner](./screenshots/Email-scanner.png)
 
 ### 4. Scam Message Detection
 
-![Scam Scanner](screenshots/scam-scanner.png)
+![Scam Scanner](./screenshots/scam-scanner.png)
 
 ### 5. Scan History
 
-![Scan History](screenshots/history.png)
+![Scan History](./screenshots/Scan-History.png)
 
 ### 6. Security Analytics
 
-![Analytics](screenshots/analytics.png)
+![Analytics](./screenshots/Analytics.png)
+
 
 
 ## Structure
