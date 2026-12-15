@@ -25,31 +25,34 @@ No pip dependencies, Docker, credentials, Node.js, or paid services are needed l
 
 
 
+
 ## Application Screenshots
 
 ### 1. Cybersecurity Dashboard
 
-![Dashboard](./screenshots/Dashboard.png)
+![Dashboard](screenshots/Dashboard.png)
 
 ### 2. URL Risk Scanner
 
-![URL Scanner](./screenshots/URL-Scanner.png)
+![URL Scanner](screenshots/URL-Scanner.png)
 
 ### 3. Phishing Email Scanner
 
-![Email Scanner](./screenshots/Email-scanner.png)
+![Email Scanner](screenshots/Email-scanner.png)
 
 ### 4. Scam Message Detection
 
-![Scam Scanner](./screenshots/scam-scanner.png)
+![Scam Scanner](screenshots/scam-scanner.png)
 
 ### 5. Scan History
 
-![Scan History](./screenshots/Scan-History.png)
+![Scan History](screenshots/Scan-History.png)
 
 ### 6. Security Analytics
 
-![Analytics](./screenshots/Analytics.png)
+![Analytics](screenshots/Analytics.png)
+
+
 
 
 
